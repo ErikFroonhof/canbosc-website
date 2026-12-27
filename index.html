@@ -16,7 +16,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
 :root{--green:#2f4a35;--moss:#6b7f4e;--stone:#f4efe6;--clay:#a2532f;--ink:#26261f;--muted:#6a675c}
-*{box-sizing:border-box}html{scroll-behavior:smooth}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:64px}
 body{margin:0;font-family:Inter,system-ui,sans-serif;color:var(--ink);background:#fff;line-height:1.6}
 h1,h2,h3{font-family:"Cormorant Garamond",Georgia,serif;font-weight:600;line-height:1.15;margin:0 0 .5em}
 h2{font-size:clamp(2rem,4vw,2.8rem);color:var(--green)}h3{font-size:1.5rem}
@@ -129,6 +129,20 @@ body{overflow-x:clip}
  blockquote{font-size:1.3rem}
  footer .wrap{flex-direction:column}
 }
+
+/* mobile menu */
+.menu-btn{display:none;background:none;border:0;width:44px;height:44px;margin-left:6px;cursor:pointer;padding:10px;color:#fff}
+.menu-btn span{display:block;height:2px;background:currentColor;margin:5px 0;border-radius:2px}
+.solid .menu-btn,.open .menu-btn{color:var(--ink)}
+@media(max-width:860px){
+ .menu-btn{display:block}
+ .nav.open{background:#fff}
+ .nav.open .logo{color:var(--green)}
+ .nav.open .langs button{border-color:#0002;color:var(--ink)}
+ .nav.open .langs button.on{color:#fff}
+ .nav.open ul{display:flex;flex-direction:column;gap:0;position:absolute;top:100%;left:0;right:0;background:#fff;box-shadow:0 8px 16px #0002;padding:8px 0}
+ .nav.open ul a{display:block;padding:14px 24px;color:var(--ink);font-size:1.05rem}
+}
 </style>
 </head>
 <body>
@@ -147,6 +161,7 @@ body{overflow-x:clip}
    <div class="langs">
     <button data-lang="en">EN</button><button data-lang="es">ES</button><button data-lang="ca">CA</button><button data-lang="nl">NL</button>
    </div>
+   <button class="menu-btn" id="menuBtn" aria-label="Menu" aria-expanded="false"><span></span><span></span><span></span></button>
   </div>
  </div>
 </header>
@@ -338,6 +353,9 @@ const MSG={en:["Sending…","Thank you! We will reply soon.","Sorry, something w
 const enq=document.getElementById('enq'),fm=document.getElementById('fmsg');
 enq.addEventListener('submit',async ev=>{ev.preventDefault();const m=MSG[document.documentElement.lang]||MSG.en;fm.textContent=m[0];
  try{const r=await fetch(enq.action,{method:'POST',body:new FormData(enq),headers:{Accept:'application/json'}});if(!r.ok)throw 0;enq.reset();fm.textContent=m[1]}catch(e){fm.textContent=m[2]}});
+const mb=document.getElementById('menuBtn');
+mb.onclick=()=>{const o=nav.classList.toggle('open');mb.setAttribute('aria-expanded',o)};
+nav.querySelectorAll('ul a').forEach(a=>a.addEventListener('click',()=>{nav.classList.remove('open');mb.setAttribute('aria-expanded',false)}));
 const lb=document.getElementById('lb');document.querySelectorAll('.gallery img').forEach(i=>i.onclick=()=>{lb.firstElementChild.src=i.src;lb.style.display='flex'});lb.onclick=()=>lb.style.display='none';
 </script>
 </body>
