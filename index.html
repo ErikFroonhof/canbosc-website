@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Can Bosc · Rural masia & retreat house in La Garrotxa</title>
+<meta name="description" content="Can Bosc: a medieval stone masia in the forests of La Garrotxa, Catalonia. Whole-house rural stays for up to 10 guests and Christian retreats in nature.">
+<link rel="canonical" href="https://canbosc.eu/">
+<meta property="og:title" content="Can Bosc · Rural masia & retreat house in La Garrotxa">
+<meta property="og:description" content="A medieval stone masia in the forests of La Garrotxa, Catalonia. Whole-house stays for up to 10 guests and Christian retreats in nature.">
+<meta property="og:image" content="https://canbosc.eu/img/house.jpg">
+<meta property="og:url" content="https://canbosc.eu/">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--green:#2f4a35;--moss:#6b7f4e;--stone:#f4efe6;--clay:#a2532f;--ink:#26261f;--muted:#6a675c}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;font-family:Inter,system-ui,sans-serif;color:var(--ink);background:#fff;line-height:1.6}
+h1,h2,h3{font-family:"Cormorant Garamond",Georgia,serif;font-weight:600;line-height:1.15;margin:0 0 .5em}
+h2{font-size:clamp(2rem,4vw,2.8rem);color:var(--green)}h3{font-size:1.5rem}
+a{color:var(--clay)}img{max-width:100%;display:block}
+.wrap{max-width:1120px;margin:0 auto;padding:0 24px}
+section{padding:88px 0}
+.eyebrow{text-transform:uppercase;letter-spacing:.14em;font-size:.78rem;color:var(--moss);font-weight:600;margin-bottom:.6em}
+.lead{font-size:1.15rem;color:var(--muted);max-width:640px}
+/* nav */
+header.nav{position:fixed;inset:0 0 auto;z-index:20;transition:background .3s}
+header.nav.solid{background:rgba(255,255,255,.96);box-shadow:0 1px 0 #0001}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:68px}
+.logo{font-family:"Cormorant Garamond",serif;font-size:1.7rem;font-weight:600;color:#fff;text-decoration:none}
+.solid .logo{color:var(--green)}
+.nav ul{display:flex;gap:26px;list-style:none;margin:0;padding:0}
+.nav ul a{color:#fff;text-decoration:none;font-size:.92rem;font-weight:500}
+.solid .nav ul a,.solid ul a{color:var(--ink)}
+.langs{display:flex;gap:4px;margin-left:24px}
+.langs button{background:none;border:1px solid #fff8;color:#fff;font:600 .72rem Inter;padding:4px 7px;border-radius:4px;cursor:pointer}
+.solid .langs button{border-color:#0002;color:var(--ink)}
+.langs button.on{background:var(--clay);border-color:var(--clay);color:#fff}
+.navright{display:flex;align-items:center}
+@media(max-width:860px){.nav ul{display:none}}
+/* hero */
+.hero{min-height:94vh;display:flex;align-items:flex-end;color:#fff;background:linear-gradient(180deg,#0005 0%,#0000 35%,#000a 100%),url(img/house.jpg) center/cover;padding:0 0 90px}
+.hero h1{font-size:clamp(2.8rem,7vw,5.2rem);margin-bottom:.2em}
+.hero p{font-size:1.25rem;max-width:620px;margin:0 0 28px;opacity:.95}
+.btn{display:inline-block;padding:14px 26px;border-radius:999px;font-weight:600;text-decoration:none;font-size:.95rem;border:0;cursor:pointer}
+.btn.primary{background:var(--clay);color:#fff}.btn.ghost{border:1.5px solid #fff;color:#fff;margin-left:10px}
+.btn.green{background:var(--green);color:#fff}
+/* paths */
+.paths{display:grid;grid-template-columns:1fr 1fr;gap:28px;margin-top:40px}
+.path{position:relative;border-radius:14px;overflow:hidden;min-height:420px;display:flex;align-items:flex-end;color:#fff;text-decoration:none}
+.path img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .6s}
+.path:hover img{transform:scale(1.04)}
+.path div{position:relative;padding:32px;background:linear-gradient(0deg,#000b,#0000);width:100%}
+.path h3{font-size:2rem;margin:0}
+@media(max-width:760px){.paths{grid-template-columns:1fr}}
+/* house */
+.split{display:grid;grid-template-columns:1.1fr 1fr;gap:56px;align-items:center}
+@media(max-width:860px){.split{grid-template-columns:1fr}}
+.facts{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:28px 0}
+.fact{background:var(--stone);border-radius:10px;padding:16px;text-align:center}
+.fact b{display:block;font-family:"Cormorant Garamond",serif;font-size:2rem;color:var(--green)}
+.fact span{font-size:.8rem;color:var(--muted)}
+.gallery{display:grid;grid-auto-flow:dense;grid-template-columns:repeat(4,1fr);grid-auto-rows:200px;gap:10px;margin-top:48px}
+.gallery img{width:100%;height:100%;object-fit:cover;border-radius:8px;cursor:zoom-in}
+.gallery .w{grid-column:span 2}.gallery .t{grid-row:span 2}
+@media(max-width:760px){.gallery{grid-template-columns:1fr 1fr;grid-auto-rows:150px}}
+ul.amen{columns:2;padding-left:18px;color:var(--muted)}
+/* retreat */
+.retreat{background:var(--green);color:#f3efe4}
+.retreat h2{color:#fff}.retreat .eyebrow{color:#c9d3a7}.retreat .lead{color:#dfe5cf}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:40px}
+.card{background:#ffffff12;border-radius:12px;padding:26px}
+.card h3{color:#fff;font-size:1.35rem}
+@media(max-width:860px){.cards{grid-template-columns:1fr}}
+blockquote{font-family:"Cormorant Garamond",serif;font-size:1.6rem;font-style:italic;margin:48px 0 0;border-left:3px solid var(--clay);padding-left:20px;color:#fff}
+blockquote cite{display:block;font-family:Inter;font-size:.85rem;font-style:normal;opacity:.7;margin-top:6px}
+/* area */
+.area{background:var(--stone)}
+.places{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:36px}
+.place{background:#fff;border-radius:12px;overflow:hidden}
+.place img{height:200px;width:100%;object-fit:cover}
+.place div{padding:20px}
+.place p{margin:0;color:var(--muted);font-size:.93rem}
+@media(max-width:860px){.places{grid-template-columns:1fr}}
+.dist{display:flex;flex-wrap:wrap;gap:10px;margin-top:28px}
+.dist span{background:#fff;padding:8px 14px;border-radius:999px;font-size:.88rem}
+/* prices */
+table{width:100%;border-collapse:collapse;margin:24px 0}
+td,th{padding:14px 10px;border-bottom:1px solid #e6e0d4;text-align:left}
+th{font-size:.8rem;text-transform:uppercase;letter-spacing:.08em;color:var(--muted)}
+.book{display:flex;flex-wrap:wrap;gap:12px;margin-top:16px}
+.book a{border:1.5px solid var(--green);color:var(--green);padding:10px 18px;border-radius:999px;text-decoration:none;font-weight:600;font-size:.9rem}
+/* contact */
+form{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+form .full{grid-column:1/-1}
+input,select,textarea{width:100%;padding:12px 14px;border:1px solid #d8d2c4;border-radius:8px;font:inherit;background:#fff}
+textarea{min-height:120px}
+label{font-size:.82rem;font-weight:600;color:var(--muted)}
+footer{background:#1f2a21;color:#c8cdbb;padding:48px 0;font-size:.88rem}
+footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:20px}
+/* lightbox */
+#lb{position:fixed;inset:0;background:#000e;display:none;align-items:center;justify-content:center;z-index:50;cursor:zoom-out}
+#lb img{max-width:92vw;max-height:90vh;border-radius:6px}
+.draft{position:fixed;bottom:14px;left:14px;z-index:30;background:#ffe9a8;color:#5a4400;font-size:.78rem;padding:6px 12px;border-radius:6px}
+</style>
+</head>
+<body>
+
+<header class="nav" id="nav">
+ <div class="wrap">
+  <a class="logo" href="#top">Can Bosc</a>
+  <div class="navright">
+   <ul>
+    <li><a href="#house" data-i18n="nav_house">The house</a></li>
+    <li><a href="#retreats" data-i18n="nav_retreats">Retreats</a></li>
+    <li><a href="#area" data-i18n="nav_area">Surroundings</a></li>
+    <li><a href="#prices" data-i18n="nav_prices">Prices</a></li>
+    <li><a href="#contact" data-i18n="nav_contact">Contact</a></li>
+   </ul>
+   <div class="langs">
+    <button data-lang="en">EN</button><button data-lang="es">ES</button><button data-lang="ca">CA</button><button data-lang="nl">NL</button>
+   </div>
+  </div>
+ </div>
+</header>
+
+<section class="hero" id="top">
+ <div class="wrap">
+  <div class="eyebrow" style="color:#e9e4c8" data-i18n="hero_eyebrow">La Garrotxa · Girona · Catalonia</div>
+  <h1 data-i18n="hero_title">A medieval masia in the forest</h1>
+  <p data-i18n="hero_text">Rest, reconnect and find stillness at Can Bosc – a stone farmhouse surrounded by woods, meadows and the hidden pools of El Brugent.</p>
+  <a class="btn primary" href="#contact" data-i18n="cta_enquire">Check availability</a>
+  <a class="btn ghost" href="#retreats" data-i18n="cta_retreat">Plan a retreat</a>
+ </div>
+</section>
+
+<section>
+ <div class="wrap">
+  <div class="eyebrow" data-i18n="welcome_eyebrow">Welcome</div>
+  <h2 data-i18n="welcome_title">One house, two ways to stay</h2>
+  <p class="lead" data-i18n="welcome_text">Whether you come with family and friends for a holiday in nature, or with your church or small group for a time of prayer and renewal, the whole house is yours.</p>
+  <div class="paths">
+   <a class="path" href="#house"><img src="img/living.jpg" alt="Living room"><div><div class="eyebrow" style="color:#e9e4c8" data-i18n="path1_eyebrow">Rural stays</div><h3 data-i18n="path1_title">Holidays for families & friends</h3></div></a>
+   <a class="path" href="#retreats"><img src="img/sunrise.jpg" alt="Sunrise over the hills at Can Bosc"><div><div class="eyebrow" style="color:#e9e4c8" data-i18n="path2_eyebrow">Tierra de Esperanza</div><h3 data-i18n="path2_title">Christian retreats in nature</h3></div></a>
+  </div>
+ </div>
+</section>
+
+<section id="house" style="padding-top:20px">
+ <div class="wrap">
+  <div class="split">
+   <div>
+    <div class="eyebrow" data-i18n="house_eyebrow">The house</div>
+    <h2 data-i18n="house_title">Eight centuries of stone, wood and fire</h2>
+    <p data-i18n="house_p1">Can Bosc has its roots in the Middle Ages. It was carefully renovated, keeping its old beams, thick stone walls and terracotta floors, and now offers plenty of space inside and out to rest and enjoy nature together.</p>
+    <p data-i18n="house_p2">Our horses, chickens, dogs and cats live on the farm too, and are wonderful company – especially for children.</p>
+    <div class="facts">
+     <div class="fact"><b>10+1</b><span data-i18n="f_guests">guests + 1 child</span></div>
+     <div class="fact"><b>5</b><span data-i18n="f_rooms">bedrooms</span></div>
+     <div class="fact"><b>4</b><span data-i18n="f_baths">bathrooms</span></div>
+     <div class="fact"><b>2</b><span data-i18n="f_fire">fireplaces</span></div>
+    </div>
+   </div>
+   <img src="img/exterior.jpg" alt="Can Bosc from the meadow" style="border-radius:14px">
+  </div>
+
+  <div class="gallery">
+   <img class="w" src="img/dining.jpg" alt="Dining room">
+   <img class="t" src="img/room-guest2.jpg" alt="Guest double room">
+   <img src="img/lounge.jpg" alt="Living room">
+   <img src="img/room-blue.jpg" alt="Blue double room">
+   <img src="img/kitchen.jpg" alt="Kitchen">
+   <img src="img/twin.jpg" alt="Twin room">
+   <img src="img/single.jpg" alt="Single room">
+   <img class="w" src="img/games.jpg" alt="Games room">
+   <img src="img/family.jpg" alt="Family room">
+   <img src="img/bath.jpg" alt="Bathroom">
+   <img class="w" src="img/pool.jpg" alt="Swimming pool">
+   <img src="img/bbq.jpg" alt="Barbecue">
+   <img src="img/horses.jpg" alt="Horses">
+   <img class="w" src="img/night-horses.jpg" alt="Horses in front of the masia at night">
+   <img class="w" src="img/roses.jpg" alt="Roses on the stone wall">
+  </div>
+
+  <div class="split" style="margin-top:48px;align-items:start">
+   <div>
+    <h3 data-i18n="rooms_title">Sleeping</h3>
+    <p data-i18n="rooms_text">Three double bedrooms, each with its own bathroom (one on the ground floor, and one master bedroom with room for an extra single bed), a twin room with two single beds plus a folding bed for a child, and a single room. Cot available.</p>
+   </div>
+   <div>
+    <h3 data-i18n="amen_title">Inside & out</h3>
+    <ul class="amen" data-i18n-list="amen_list">
+     <li>Wood fireplaces</li><li>Games & reading room</li><li>Fully equipped kitchen</li><li>Wood-fired oven & BBQ</li><li>Round pool (summer)</li><li>Terrace over the forest</li><li>Wifi & TV</li><li>Free parking</li><li>Pets welcome (1)</li><li>Basketball area</li>
+    </ul>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="retreat" id="retreats">
+ <div class="wrap">
+  <div class="split">
+   <div>
+    <div class="eyebrow">Tierra de Esperanza</div>
+    <h2 data-i18n="ret_title">A place to be still</h2>
+    <p class="lead" data-i18n="ret_text">We are a Christian family and we love to open our home to churches, ministries, small groups and families who want to step away, pray, worship and listen in the quiet of creation.</p>
+   </div>
+   <img src="img/horses-view.jpg" alt="Horses grazing with the mountains behind" style="border-radius:14px;max-height:420px;object-fit:cover;width:100%">
+  </div>
+  <div class="cards">
+   <div class="card"><h3 data-i18n="rc1_t">Space to gather</h3><p data-i18n="rc1_p">A large dining room and living room with fireplace for worship, teaching and sharing, and a terrace and meadows for prayer walks.</p></div>
+   <div class="card"><h3 data-i18n="rc2_t">Meals together</h3><p data-i18n="rc2_p">On request we prepare a three-course meal from the wood-fired oven, or you cook together in the big farmhouse kitchen.</p></div>
+   <div class="card"><h3 data-i18n="rc3_t">Creativity & nature</h3><p><span data-i18n="rc3_p">Add a painting workshop with our daughter Fernanda Jiménez, a professional artist who lives at Can Bosc, hike to old hermitages like Santa Maria de les Encies, or swim in the pools of El Brugent.</span> <a href="https://www.fernandajimenezart.com/" target="_blank" rel="noopener" style="color:#f0c9a8">fernandajimenezart.com</a></p></div>
+  </div>
+  <p style="margin-top:32px" data-i18n="ret_who">Ideal for leadership retreats, couples' weekends, prayer and fasting days, youth leaders and family camps. Tell us what you are planning and we will help you shape the days.</p>
+  <a class="btn primary" href="#contact" data-i18n="cta_retreat">Plan a retreat</a>
+  <blockquote>“Come with me by yourselves to a quiet place and get some rest.”<cite>Mark 6:31</cite></blockquote>
+ </div>
+</section>
+
+<section class="area" id="area">
+ <div class="wrap">
+  <div class="eyebrow" data-i18n="area_eyebrow">Surroundings</div>
+  <h2 data-i18n="area_title">The volcanic Garrotxa on your doorstep</h2>
+  <p class="lead" data-i18n="area_text">Forested hills, river gorges and village markets. Walk straight from the house onto hiking trails, or drive a few minutes to the waterfalls of El Brugent.</p>
+  <div class="places">
+   <div class="place"><img src="img/brugent-pool.jpg" alt="Pool and waterfall"><div><h3 data-i18n="pl1_t">El Brugent pools</h3><p data-i18n="pl1_p">Seven natural pools and waterfalls along the river, a short drive, bike ride or walk away. Some must be booked in summer.</p></div></div>
+   <div class="place"><img src="img/hills.jpg" alt="Sunset over the hills"><div><h3 data-i18n="pl2_t">Hiking & cycling</h3><p data-i18n="pl2_p">Trails from the door, the gorges of the Molí d'en Murri, the Carrilet greenway and horse riding nearby.</p></div></div>
+   <div class="place"><img src="img/meal.jpg" alt="Shared meal at the dining table"><div><h3 data-i18n="pl3_t">Villages & food</h3><p data-i18n="pl3_p">Les Planes d'Hostoles (Friday market), Sant Feliu de Pallerols, Santa Pau, Besalú and the Vall d'en Bas – with excellent Catalan cooking.</p></div></div>
+  </div>
+  <div class="dist">
+   <span>🏘 Les Planes d'Hostoles · 5 km</span><span>🌋 Olot · 25 min</span><span>🏰 Girona · 40 min</span><span>🏖 Costa Brava · 45 min</span><span>🏔 Pyrenees · 1h30</span><span>✈ Girona airport · 45 min</span>
+  </div>
+ </div>
+</section>
+
+<section id="prices">
+ <div class="wrap">
+  <div class="split" style="align-items:start">
+   <div>
+    <div class="eyebrow" data-i18n="pr_eyebrow">Prices</div>
+    <h2 data-i18n="pr_title">The whole house, for up to 10 guests plus a child</h2>
+    <table>
+     <tr><th data-i18n="pr_season">Season</th><th data-i18n="pr_night">Per night</th><th data-i18n="pr_week">Per week</th></tr>
+     <tr><td data-i18n="pr_low">Low & mid season</td><td>€410 – €460</td><td>€2,620</td></tr>
+     <tr><td data-i18n="pr_high">High season & holidays</td><td>€510</td><td>€3,170</td></tr>
+    </table>
+    <p style="color:var(--muted);font-size:.9rem" data-i18n="pr_note">Minimum 2 nights. Cleaning, bed linen and towels included. Pets €20 per night. Retreat groups: ask us for a package price.</p>
+   </div>
+   <div>
+    <h3 data-i18n="bk_title">Book your stay</h3>
+    <p data-i18n="bk_text">Book directly with us through the form below, or on your favourite platform:</p>
+    <div class="book">
+     <a href="https://www.airbnb.com/h/tierradelaesperanza" target="_blank" rel="noopener">Airbnb</a>
+     <a href="https://www.booking.com/hotel/es/can-bosc-quiet-artful-masia-near-brugent-pools-and-forests.html" target="_blank" rel="noopener">Booking.com</a>
+     <a href="https://www.micazu.com/vacation-rentals/spain/costa-brava/girona/can-bosch-casa-rural-47142/" target="_blank" rel="noopener">Micazu</a>
+     <a href="https://ruralapp.cat/casa-rural-can-bosch---les-encies-pg-001363-es" target="_blank" rel="noopener">RuralApp</a>
+    </div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section id="contact" style="background:var(--stone)">
+ <div class="wrap" style="max-width:820px">
+  <div class="eyebrow" data-i18n="ct_eyebrow">Contact</div>
+  <h2 data-i18n="ct_title">Tell us about your stay</h2>
+  <p class="lead" data-i18n="ct_text">Erik and Martha will reply personally, usually within a day. We speak English, Spanish, Dutch and German.</p>
+  <form id="enq" action="https://formspree.io/f/mjyrjnyv" method="POST">
+   <div><label for="f-name" data-i18n="fm_name">Name</label><input id="f-name" name="name" required></div>
+   <div><label for="f-email" data-i18n="fm_email">Email</label><input id="f-email" type="email" name="email" required></div>
+   <div><label for="f-type" data-i18n="fm_type">Type of stay</label><select id="f-type" name="type"><option data-i18n="fm_t1">Holiday</option><option data-i18n="fm_t2">Christian retreat / group</option><option data-i18n="fm_t3">Other</option></select></div>
+   <div><label for="f-guests" data-i18n="fm_guests">Guests</label><input id="f-guests" name="guests" type="number" min="1" max="11" value="6"></div>
+   <div><label for="f-arr" data-i18n="fm_arrive">Arrival</label><input id="f-arr" name="arrival" type="date"></div>
+   <div><label for="f-dep" data-i18n="fm_depart">Departure</label><input id="f-dep" name="departure" type="date"></div>
+   <div class="full"><label for="f-msg" data-i18n="fm_msg">Message</label><textarea id="f-msg" name="message"></textarea></div>
+   <input type="hidden" name="_subject" value="New enquiry from canbosc.eu">
+   <div class="full"><button class="btn green" data-i18n="fm_send">Send enquiry</button> <span id="fmsg" style="margin-left:12px;color:var(--clay)" role="status"></span></div>
+  </form>
+ </div>
+</section>
+
+<footer>
+ <div class="wrap">
+  <div><b style="font-family:'Cormorant Garamond',serif;font-size:1.4rem;color:#fff">Can Bosc</b><br>Les Encies · 17172 Les Planes d'Hostoles · Girona<br><span data-i18n="ft_lic">Tourist licence</span> PG-001363</div>
+  <div>© 2026 Can Bosc · Erik & Martha<br><span data-i18n="ft_art">Art by our daughter</span> <a href="https://www.fernandajimenezart.com/" target="_blank" rel="noopener" style="color:#e9c9a8">Fernanda Jiménez</a></div>
+ </div>
+</footer>
+
+<div id="lb"><img alt=""></div>
+
+<script>
+const T={
+es:{nav_house:"La casa",nav_retreats:"Retiros",nav_area:"Entorno",nav_prices:"Precios",nav_contact:"Contacto",hero_eyebrow:"La Garrotxa · Girona · Cataluña",hero_title:"Una masía medieval en el bosque",hero_text:"Descansa, reconecta y encuentra silencio en Can Bosc, una masía de piedra rodeada de bosques, prados y las pozas escondidas de El Brugent.",cta_enquire:"Consultar disponibilidad",cta_retreat:"Organizar un retiro",welcome_eyebrow:"Bienvenidos",welcome_title:"Una casa, dos maneras de alojarse",welcome_text:"Tanto si venís en familia o con amigos de vacaciones en la naturaleza, como con vuestra iglesia o grupo para un tiempo de oración y renovación, la casa entera es vuestra.",path1_eyebrow:"Turismo rural",path1_title:"Vacaciones en familia y con amigos",path2_title:"Retiros cristianos en la naturaleza",house_eyebrow:"La casa",house_title:"Ocho siglos de piedra, madera y fuego",house_p1:"Can Bosc tiene sus orígenes en la Edad Media. Fue renovada con cuidado, manteniendo las vigas antiguas, los gruesos muros de piedra y los suelos de barro, y ofrece mucho espacio dentro y fuera para descansar y disfrutar juntos de la naturaleza.",house_p2:"Nuestros caballos, gallinas, perros y gatos también viven en la finca y son una gran compañía, sobre todo para los niños.",f_guests:"personas + 1 niño",f_rooms:"habitaciones",f_baths:"baños",f_fire:"chimeneas",rooms_title:"Dormitorios",rooms_text:"Tres habitaciones dobles con baño propio (una en planta baja, y un dormitorio principal con espacio para una cama individual extra), una habitación con dos camas individuales y una cama plegable para un niño, y una habitación individual. Cuna disponible.",amen_title:"Dentro y fuera",amen_list:["Chimeneas de leña","Sala de juegos y lectura","Cocina totalmente equipada","Horno de leña y barbacoa","Piscina redonda (verano)","Terraza sobre el bosque","Wifi y TV","Parking gratuito","Se admite 1 mascota","Zona de baloncesto"],ret_title:"Un lugar para estar en quietud",ret_text:"Somos una familia cristiana y nos encanta abrir nuestra casa a iglesias, ministerios, grupos pequeños y familias que quieren apartarse, orar, adorar y escuchar en el silencio de la creación.",rc1_t:"Espacio para reunirse",rc1_p:"Un gran comedor y salón con chimenea para alabanza, enseñanza y compartir, y una terraza y prados para caminatas de oración.",rc2_t:"Comidas juntos",rc2_p:"Bajo petición preparamos una comida de tres platos en el horno de leña, o cocináis juntos en la gran cocina de la masía.",rc3_t:"Creatividad y naturaleza",rc3_p:"Añadid un taller de pintura con nuestra hija Fernanda Jiménez, artista profesional que vive en Can Bosc, caminad hasta ermitas como Santa Maria de les Encies o bañaos en las pozas de El Brugent.",ret_who:"Ideal para retiros de líderes, fines de semana de matrimonios, días de oración y ayuno, líderes de jóvenes y campamentos familiares. Contadnos qué estáis planeando y os ayudamos a dar forma a los días.",area_eyebrow:"Entorno",area_title:"La Garrotxa volcánica a la puerta",area_text:"Colinas boscosas, gargantas de río y mercados de pueblo. Sal caminando de casa por senderos, o conduce unos minutos hasta las cascadas de El Brugent.",pl1_t:"Pozas de El Brugent",pl1_p:"Siete pozas naturales y cascadas a lo largo del río, a poca distancia en coche, bici o a pie. En verano algunas requieren reserva.",pl2_t:"Senderismo y bici",pl2_p:"Senderos desde la puerta, las gorgas del Molí d'en Murri, la vía verde del Carrilet y paseos a caballo cerca.",pl3_t:"Pueblos y gastronomía",pl3_p:"Les Planes d'Hostoles (mercado los viernes), Sant Feliu de Pallerols, Santa Pau, Besalú y la Vall d'en Bas, con excelente cocina catalana.",pr_eyebrow:"Precios",pr_title:"La casa entera, hasta 10 personas más un niño",pr_season:"Temporada",pr_night:"Por noche",pr_week:"Por semana",pr_low:"Temporada baja y media",pr_high:"Temporada alta y festivos",pr_note:"Mínimo 2 noches. Limpieza, ropa de cama y toallas incluidas. Mascotas 20 € por noche. Grupos de retiro: pedidnos un precio de paquete.",bk_title:"Reserva tu estancia",bk_text:"Reserva directamente con nosotros con el formulario, o en tu plataforma favorita:",ct_eyebrow:"Contacto",ct_title:"Cuéntanos sobre tu estancia",ct_text:"Erik y Martha responden personalmente, normalmente en un día. Hablamos inglés, castellano, neerlandés y alemán.",fm_name:"Nombre",fm_email:"Email",fm_type:"Tipo de estancia",fm_t1:"Vacaciones",fm_t2:"Retiro cristiano / grupo",fm_t3:"Otro",fm_guests:"Personas",fm_arrive:"Llegada",fm_depart:"Salida",fm_msg:"Mensaje",fm_send:"Enviar consulta",ft_lic:"Registro turístico",ft_art:"Arte de nuestra hija"},
+ca:{nav_house:"La casa",nav_retreats:"Recessos",nav_area:"Entorn",nav_prices:"Preus",nav_contact:"Contacte",hero_eyebrow:"La Garrotxa · Girona · Catalunya",hero_title:"Una masia medieval al bosc",hero_text:"Descansa, retroba't i troba el silenci a Can Bosc, una masia de pedra envoltada de boscos, prats i els gorgs amagats del Brugent.",cta_enquire:"Consultar disponibilitat",cta_retreat:"Organitzar un recés",welcome_eyebrow:"Benvinguts",welcome_title:"Una casa, dues maneres d'estar-s'hi",welcome_text:"Tant si veniu en família o amb amics de vacances a la natura, com amb la vostra església o grup per a un temps de pregària i renovació, tota la casa és vostra.",path1_eyebrow:"Turisme rural",path1_title:"Vacances en família i amb amics",path2_title:"Recessos cristians a la natura",house_eyebrow:"La casa",house_title:"Vuit segles de pedra, fusta i foc",house_p1:"Can Bosc té els seus orígens a l'edat mitjana. Es va restaurar amb cura, conservant les bigues antigues, els gruixuts murs de pedra i els terres de terracota, i ofereix molt d'espai dins i fora per descansar i gaudir junts de la natura.",house_p2:"Els nostres cavalls, gallines, gossos i gats també viuen a la finca i són una gran companyia, sobretot per als infants.",f_guests:"persones + 1 infant",f_rooms:"habitacions",f_baths:"banys",f_fire:"llars de foc",rooms_title:"Habitacions",rooms_text:"Tres habitacions dobles amb bany propi (una a la planta baixa, i una habitació principal amb espai per a un llit individual extra), una habitació amb dos llits individuals i un llit plegable per a un infant, i una habitació individual. Bressol disponible.",amen_title:"Dins i fora",amen_list:["Llars de foc de llenya","Sala de jocs i lectura","Cuina totalment equipada","Forn de llenya i barbacoa","Piscina rodona (estiu)","Terrassa sobre el bosc","Wifi i TV","Aparcament gratuït","S'admet 1 mascota","Zona de bàsquet"],ret_title:"Un lloc per aturar-se",ret_text:"Som una família cristiana i ens encanta obrir casa nostra a esglésies, ministeris, grups petits i famílies que volen apartar-se, pregar, adorar i escoltar en el silenci de la creació.",rc1_t:"Espai per reunir-se",rc1_p:"Un gran menjador i sala d'estar amb llar de foc per a lloança, ensenyament i compartir, i una terrassa i prats per a caminades de pregària.",rc2_t:"Àpats junts",rc2_p:"A petició preparem un àpat de tres plats al forn de llenya, o cuineu junts a la gran cuina de la masia.",rc3_t:"Creativitat i natura",rc3_p:"Afegiu-hi un taller de pintura amb la nostra filla Fernanda Jiménez, artista professional que viu a Can Bosc, camineu fins a ermites com Santa Maria de les Encies o banyeu-vos als gorgs del Brugent.",ret_who:"Ideal per a recessos de líders, caps de setmana de parelles, dies de pregària i dejuni, líders de joves i campaments familiars. Expliqueu-nos què planegeu i us ajudarem a donar forma als dies.",area_eyebrow:"Entorn",area_title:"La Garrotxa volcànica a la porta",area_text:"Turons boscosos, gorges de riu i mercats de poble. Surt a peu de casa pels senders, o condueix uns minuts fins a les cascades del Brugent.",pl1_t:"Gorgs del Brugent",pl1_p:"Set gorgs naturals i cascades al llarg del riu, a poca distància en cotxe, bici o a peu. A l'estiu alguns s'han de reservar.",pl2_t:"Senderisme i bici",pl2_p:"Senders des de la porta, els gorgs del Molí d'en Murri, la via verda del Carrilet i passejades a cavall a prop.",pl3_t:"Pobles i gastronomia",pl3_p:"Les Planes d'Hostoles (mercat els divendres), Sant Feliu de Pallerols, Santa Pau, Besalú i la Vall d'en Bas, amb una cuina catalana excel·lent.",pr_eyebrow:"Preus",pr_title:"Tota la casa, fins a 10 persones més un infant",pr_season:"Temporada",pr_night:"Per nit",pr_week:"Per setmana",pr_low:"Temporada baixa i mitjana",pr_high:"Temporada alta i festius",pr_note:"Mínim 2 nits. Neteja, roba de llit i tovalloles incloses. Mascotes 20 € per nit. Grups de recés: demaneu-nos un preu de paquet.",bk_title:"Reserva la teva estada",bk_text:"Reserva directament amb nosaltres amb el formulari, o a la teva plataforma preferida:",ct_eyebrow:"Contacte",ct_title:"Explica'ns la teva estada",ct_text:"L'Erik i la Martha responen personalment, normalment en un dia. Parlem anglès, castellà, neerlandès i alemany.",fm_name:"Nom",fm_email:"Correu",fm_type:"Tipus d'estada",fm_t1:"Vacances",fm_t2:"Recés cristià / grup",fm_t3:"Altres",fm_guests:"Persones",fm_arrive:"Arribada",fm_depart:"Sortida",fm_msg:"Missatge",fm_send:"Enviar consulta",ft_lic:"Registre turístic",ft_art:"Art de la nostra filla"},
+nl:{nav_house:"Het huis",nav_retreats:"Retraites",nav_area:"Omgeving",nav_prices:"Prijzen",nav_contact:"Contact",hero_eyebrow:"La Garrotxa · Girona · Catalonië",hero_title:"Een middeleeuwse masia in het bos",hero_text:"Rust uit, kom tot jezelf en vind stilte in Can Bosc – een stenen boerderij omringd door bossen, weides en de verborgen natuurbaden van El Brugent.",cta_enquire:"Beschikbaarheid opvragen",cta_retreat:"Plan een retraite",welcome_eyebrow:"Welkom",welcome_title:"Eén huis, twee manieren om te verblijven",welcome_text:"Of je nu met familie en vrienden komt voor een vakantie in de natuur, of met je kerk of kleine groep voor een tijd van gebed en vernieuwing: het hele huis is van jullie.",path1_eyebrow:"Plattelandsvakantie",path1_title:"Vakantie met familie en vrienden",path2_title:"Christelijke retraites in de natuur",house_eyebrow:"Het huis",house_title:"Acht eeuwen steen, hout en vuur",house_p1:"Can Bosc gaat terug tot de middeleeuwen. Het is zorgvuldig gerenoveerd met behoud van oude balken, dikke stenen muren en terracotta vloeren, en biedt binnen en buiten veel ruimte om samen te genieten van de natuur.",house_p2:"Onze paarden, kippen, honden en katten wonen ook op de boerderij en zijn geweldig gezelschap, vooral voor kinderen.",f_guests:"gasten + 1 kind",f_rooms:"slaapkamers",f_baths:"badkamers",f_fire:"open haarden",rooms_title:"Slapen",rooms_text:"Drie tweepersoonskamers met eigen badkamer (één op de begane grond, en een master bedroom met ruimte voor een extra eenpersoonsbed), een kamer met twee eenpersoonsbedden en een vouwbed voor een kind, en een eenpersoonskamer. Babybedje beschikbaar.",amen_title:"Binnen en buiten",amen_list:["Open haarden","Spel- en leeskamer","Volledig uitgeruste keuken","Houtoven en barbecue","Rond zwembad (zomer)","Terras met uitzicht op het bos","Wifi en tv","Gratis parkeren","1 huisdier welkom","Basketbalveldje"],ret_title:"Een plek om stil te worden",ret_text:"Wij zijn een christelijk gezin en openen ons huis graag voor kerken, bedieningen, kleine groepen en gezinnen die zich even willen terugtrekken om te bidden, te aanbidden en te luisteren in de stilte van de schepping.",rc1_t:"Ruimte om samen te komen",rc1_p:"Een grote eetkamer en woonkamer met open haard voor aanbidding, onderwijs en delen, en een terras en weides voor gebedswandelingen.",rc2_t:"Samen eten",rc2_p:"Op verzoek bereiden we een driegangenmaaltijd uit de houtoven, of jullie koken samen in de grote boerderijkeuken.",rc3_t:"Creativiteit en natuur",rc3_p:"Voeg een schilderworkshop toe met onze dochter Fernanda Jiménez, een professionele kunstschilder die op Can Bosc woont, wandel naar oude kapellen zoals Santa Maria de les Encies, of zwem in de natuurbaden van El Brugent.",ret_who:"Ideaal voor leiderschapsretraites, weekenden voor stellen, gebeds- en vastendagen, jeugdleiders en gezinskampen. Vertel ons wat je plant en we helpen de dagen vorm te geven.",area_eyebrow:"Omgeving",area_title:"De vulkanische Garrotxa voor de deur",area_text:"Beboste heuvels, rivierkloven en dorpsmarkten. Loop vanaf het huis zo de wandelpaden op, of rij een paar minuten naar de watervallen van El Brugent.",pl1_t:"Natuurbaden van El Brugent",pl1_p:"Zeven natuurlijke poelen en watervallen langs de rivier, vlakbij met de auto, fiets of te voet. In de zomer moeten sommige worden gereserveerd.",pl2_t:"Wandelen en fietsen",pl2_p:"Paden vanaf de deur, de kloven van de Molí d'en Murri, de Carrilet-fietsroute en paardrijden in de buurt.",pl3_t:"Dorpjes en eten",pl3_p:"Les Planes d'Hostoles (vrijdagmarkt), Sant Feliu de Pallerols, Santa Pau, Besalú en de Vall d'en Bas – met uitstekende Catalaanse keuken.",pr_eyebrow:"Prijzen",pr_title:"Het hele huis, tot 10 gasten plus een kind",pr_season:"Seizoen",pr_night:"Per nacht",pr_week:"Per week",pr_low:"Laag- en middenseizoen",pr_high:"Hoogseizoen en feestdagen",pr_note:"Minimaal 2 nachten. Schoonmaak, bedlinnen en handdoeken inbegrepen. Huisdier € 20 per nacht. Retraitegroepen: vraag naar een pakketprijs.",bk_title:"Boek je verblijf",bk_text:"Boek rechtstreeks bij ons via het formulier, of via je favoriete platform:",ct_eyebrow:"Contact",ct_title:"Vertel ons over je verblijf",ct_text:"Erik en Martha antwoorden persoonlijk, meestal binnen een dag. We spreken Engels, Spaans, Nederlands en Duits.",fm_name:"Naam",fm_email:"E-mail",fm_type:"Soort verblijf",fm_t1:"Vakantie",fm_t2:"Christelijke retraite / groep",fm_t3:"Anders",fm_guests:"Gasten",fm_arrive:"Aankomst",fm_depart:"Vertrek",fm_msg:"Bericht",fm_send:"Verstuur aanvraag",ft_lic:"Toeristische registratie",ft_art:"Kunst van onze dochter"}
+};
+const EN={};document.querySelectorAll('[data-i18n]').forEach(e=>EN[e.dataset.i18n]=e.textContent);
+document.querySelectorAll('[data-i18n-list]').forEach(e=>EN[e.dataset.i18nList]=[...e.children].map(li=>li.textContent));
+function setLang(l){const d=l==='en'?EN:{...EN,...T[l]};document.documentElement.lang=l;
+ document.querySelectorAll('[data-i18n]').forEach(e=>{const v=d[e.dataset.i18n];if(v)e.textContent=v});
+ document.querySelectorAll('[data-i18n-list]').forEach(e=>{const v=d[e.dataset.i18nList];if(v)e.innerHTML=v.map(x=>'<li>'+x+'</li>').join('')});
+ document.querySelectorAll('.langs button').forEach(b=>b.classList.toggle('on',b.dataset.lang===l));
+ try{localStorage.setItem('lang',l)}catch(e){}}
+document.querySelectorAll('.langs button').forEach(b=>b.onclick=()=>setLang(b.dataset.lang));
+let start='en';try{start=localStorage.getItem('lang')||(navigator.language||'en').slice(0,2)}catch(e){}
+setLang(['en','es','ca','nl'].includes(start)?start:'en');
+const nav=document.getElementById('nav');addEventListener('scroll',()=>nav.classList.toggle('solid',scrollY>60));
+
+const MSG={en:["Sending…","Thank you! We will reply soon.","Sorry, something went wrong. Please try again or book via Airbnb."],es:["Enviando…","¡Gracias! Te responderemos pronto.","Lo sentimos, algo ha fallado. Inténtalo de nuevo o reserva por Airbnb."],ca:["Enviant…","Gràcies! Et respondrem aviat.","Ho sentim, alguna cosa ha fallat. Torna-ho a provar o reserva per Airbnb."],nl:["Bezig met verzenden…","Dank je! We antwoorden snel.","Sorry, er ging iets mis. Probeer het opnieuw of boek via Airbnb."]};
+const enq=document.getElementById('enq'),fm=document.getElementById('fmsg');
+enq.addEventListener('submit',async ev=>{ev.preventDefault();const m=MSG[document.documentElement.lang]||MSG.en;fm.textContent=m[0];
+ try{const r=await fetch(enq.action,{method:'POST',body:new FormData(enq),headers:{Accept:'application/json'}});if(!r.ok)throw 0;enq.reset();fm.textContent=m[1]}catch(e){fm.textContent=m[2]}});
+const lb=document.getElementById('lb');document.querySelectorAll('.gallery img').forEach(i=>i.onclick=()=>{lb.firstElementChild.src=i.src;lb.style.display='flex'});lb.onclick=()=>lb.style.display='none';
+</script>
+</body>
+</html>
