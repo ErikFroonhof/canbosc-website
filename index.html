@@ -104,6 +104,31 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:20px}
 #lb{position:fixed;inset:0;background:#000e;display:none;align-items:center;justify-content:center;z-index:50;cursor:zoom-out}
 #lb img{max-width:92vw;max-height:90vh;border-radius:6px}
 .draft{position:fixed;bottom:14px;left:14px;z-index:30;background:#ffe9a8;color:#5a4400;font-size:.78rem;padding:6px 12px;border-radius:6px}
+
+/* mobile fixes */
+*{min-width:0}
+body{overflow-x:clip}
+@media(max-width:600px){
+ section{padding:60px 0}
+ .wrap{padding:0 18px}
+ .nav .wrap{height:60px}
+ .logo{font-size:1.45rem}
+ .langs{margin-left:10px;gap:3px}
+ .langs button{padding:5px 6px;min-height:32px}
+ .hero{padding-bottom:60px;min-height:88vh}
+ .hero p{font-size:1.08rem}
+ .btn{padding:13px 20px}
+ .btn.ghost{margin:10px 0 0}
+ .facts{grid-template-columns:repeat(2,1fr)}
+ .split{gap:28px}
+ .path{min-height:300px}
+ .path h3{font-size:1.6rem}
+ ul.amen{columns:1}
+ form{grid-template-columns:1fr}
+ td,th{padding:10px 6px;font-size:.92rem}
+ blockquote{font-size:1.3rem}
+ footer .wrap{flex-direction:column}
+}
 </style>
 </head>
 <body>
